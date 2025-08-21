@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hamilton College Revision App — Demo</title>
+<link rel="stylesheet" href="./styles.css" />
+<script src="https://res.cdn.office.net/teams-js/2.18.0/js/MicrosoftTeams.min.js"></script>
+</head>
+<body>
+<div id="app">
+<header>
+<h1>Hamilton College Revision App (Demo)</h1>
+<p class="muted">Personal tab • mock data • runs entirely in the browser</p>
+</header>
+
+
+<section class="panel">
+<div class="row">
+<label>Subject</label>
+<select id="subject"></select>
+</div>
+<div class="row">
+<label>Level</label>
+<select id="level">
+<option>National 5</option>
+<option>Higher</option>
+<option>Advanced Higher</option>
+</select>
+</div>
+<div class="row">
+<label><input type="checkbox" id="wholeCourse" checked /> Whole course</label>
+</div>
+<div class="row" id="topicsRow" style="display:none;">
+<label>Topics (comma-separated)</label>
+<input id="topics" placeholder="e.g. Database Design, SQL" />
+</div>
+<div class="row">
+<button id="generate">Generate practice paper</button>
+</div>
+</section>
+
+
+<section class="panel" id="paperPanel" style="display:none;">
+<h2 id="paperTitle"></h2>
+<div id="questions"></div>
+<div class="actions">
+<button id="mark">Submit & mark</button>
+<button id="reset">Reset</button>
+</div>
+</section>
+
+
+<section class="panel" id="resultsPanel" style="display:none;">
+<h2>Results</h2>
+<div id="score"></div>
+<div id="details"></div>
+<h3>Personalised notes</h3>
+<ul id="notes"></ul>
+</section>
+</div>
+
+
+<script src="./app.js"></script>
+</body>
+</html>
